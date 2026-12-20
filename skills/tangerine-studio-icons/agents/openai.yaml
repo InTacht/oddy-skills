@@ -1,0 +1,14 @@
+interface:
+  display_name: Tangerine Studio Icons
+  short_description: Render orange molded icons with a consistent camera
+  default_prompt: Use $tangerine-studio-icons to render a matching wallet, camera
+    and backpack.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

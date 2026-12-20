@@ -1,0 +1,14 @@
+interface:
+  display_name: Cobalt Gold Icons
+  short_description: Create rounded cobalt-and-gold dimensional icons
+  default_prompt: Use $cobalt-gold-icons to create a square safe with a golden locking
+    wheel.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

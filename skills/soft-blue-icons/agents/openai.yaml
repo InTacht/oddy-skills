@@ -1,0 +1,14 @@
+interface:
+  display_name: Soft Blue Icons
+  short_description: Render satin-blue 3D icons with selective coral accents
+  default_prompt: Use $soft-blue-icons to create a square safe with a coral locking
+    wheel.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

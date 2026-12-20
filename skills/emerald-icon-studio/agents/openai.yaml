@@ -1,0 +1,13 @@
+interface:
+  display_name: Emerald Icon Studio
+  short_description: Draw left-facing emerald icons with balanced proportions
+  default_prompt: Use $emerald-icon-studio to generate a stock screener icon.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

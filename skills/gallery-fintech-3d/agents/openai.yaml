@@ -1,0 +1,14 @@
+interface:
+  display_name: Gallery Fintech 3D
+  short_description: Create material-led 3D illustrations for fintech apps
+  default_prompt: Use $gallery-fintech-3d to create matching Trade Ideas, Baskets,
+    and product feature illustrations.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

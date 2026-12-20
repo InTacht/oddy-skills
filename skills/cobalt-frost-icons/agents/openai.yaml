@@ -1,0 +1,14 @@
+interface:
+  display_name: Cobalt Frost Icons
+  short_description: Create matching cobalt and frosted periwinkle UI icons
+  default_prompt: Use $cobalt-frost-icons to create a matching search, alert, and
+    document icon set.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

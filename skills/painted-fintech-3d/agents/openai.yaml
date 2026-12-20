@@ -1,0 +1,15 @@
+interface:
+  display_name: Painted Fintech 3D
+  short_description: Hand-painted 3D objects for mobile screens and UI icons
+  default_prompt: Use $painted-fintech-3d to create matching transparent illustrations
+    for Trade Ideas, Baskets, and Screeners.
+  brand_color: '#F76B15'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

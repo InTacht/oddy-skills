@@ -1,0 +1,14 @@
+interface:
+  display_name: Accent Glass
+  short_description: Create frosted glass icons with apricot-orange accents
+  default_prompt: Use $accent-glass to create a square safe with a light orange locking
+    wheel.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

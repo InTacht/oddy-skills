@@ -1,0 +1,14 @@
+interface:
+  display_name: Orange Outline Icons
+  short_description: Draw matching left-facing orange outline illustrations
+  default_prompt: Use $orange-outline-icons to draw a wallet, a payment card, and
+    a gift as a matching set.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
